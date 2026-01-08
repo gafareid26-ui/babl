@@ -1,0 +1,33 @@
+{
+    "users": {
+        "7939712752": {
+            "username": "algado13",
+            "first_seen": "2026-01-05",
+            "last_seen": "2026-01-05",
+            "total_actions": 62,
+            "actions_today": 62,
+            "sessions": 0,
+            "last_action_date": "2026-01-05"
+        }
+    },
+    "transactions": {},
+    "commands": {
+        "/start": {
+            "count": 12,
+            "users": [
+                "7939712752"
+            ]
+        }
+    },
+    "sessions": {},
+    "daily_stats": {
+        "2026-01-05": {
+            "total_users": 1,
+            "total_actions": 59,
+            "new_users": 0,
+            "active_users": [
+                "7939712752"
+            ]
+        }
+    }
+}
